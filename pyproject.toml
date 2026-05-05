@@ -1,0 +1,13 @@
+[project]
+name = "firebase-service"
+version = "0.1.0"
+description = "Simple Firebase RTDB wrapper"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "firebase-admin>=7.4.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
